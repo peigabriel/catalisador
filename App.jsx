@@ -1,24 +1,11 @@
-import React, { useState } from 'react';
+import React from 'react'
 
 export default function App() {
-  const [user, setUser] = useState(null);
-
-  const login = () => setUser({ name: 'Aluno Demo' });
-  const logout = () => setUser(null);
-
   return (
-    <div style={{ fontFamily: 'sans-serif', padding: 20 }}>
-      {!user ? (
-        <>
-          <h1>Login - Catalisador 30 Dias</h1>
-          <button onClick={login}>Entrar</button>
-        </>
-      ) : (
-        <>
-          <h1>Bem-vindo, {user.name}</h1>
-          <button onClick={logout}>Sair</button>
-        </>
-      )}
+    <div style={{fontFamily:'system-ui, -apple-system, Segoe UI, Roboto, sans-serif', padding: 24}}>
+      <h1 style={{marginTop:0}}>Catalisador 30 Dias</h1>
+      <p>Deploy de teste funcionando ✅</p>
+      <p>Se você vê esta tela no Vercel, a configuração de build/output está correta (<code>npm run build</code> → <code>dist</code>).</p>
     </div>
-  );
+  )
 }
